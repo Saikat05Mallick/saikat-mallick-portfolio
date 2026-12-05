@@ -46,3 +46,8 @@ ACCURACY NOTES
 PUBLISHING
 You can publish this static website for free using GitHub Pages with a public repository.
 The website is not online merely because it opens on your Mac. Ask for help with GitHub Pages when ready.
+
+
+CONTACT FORM
+------------
+The contact form is connected to Formspree endpoint https://formspree.io/f/xwlbkkar. Verify the destination email in your Formspree account before testing submissions.
