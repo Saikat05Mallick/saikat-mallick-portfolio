@@ -51,3 +51,8 @@ The website is not online merely because it opens on your Mac. Ask for help with
 CONTACT FORM
 ------------
 The contact form is connected to Formspree endpoint https://formspree.io/f/xwlbkkar. Verify the destination email in your Formspree account before testing submissions.
+
+
+FORM EMAIL NOTIFICATIONS
+------------------------
+Formspree stores submissions in your Formspree dashboard. To receive a copy in your normal Gmail inbox, open this form in Formspree, go to Settings, find email notifications / target email, set your Gmail address, and complete any verification request. Test with a message after verification.

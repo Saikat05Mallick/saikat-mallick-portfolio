@@ -14,3 +14,18 @@
 .hp-field{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
 .contact-submit:disabled{opacity:.65;cursor:wait}
 @media(max-width:680px){.contact-form{margin-top:18px}.contact-form input,.contact-form textarea{font-size:16px}}
+
+/* Refined contact form layout: keep labels and fields on separate lines. */
+.contact-card{min-width:0;align-self:stretch}
+.contact-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:22px;width:100%}
+.contact-form>label{display:block;font:600 11px "DM Sans",Arial,sans-serif;color:#26364d;margin:7px 0 0;line-height:1.4}
+.contact-form input:not([type="hidden"]),.contact-form textarea{display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box;border:1px solid #d9dee6;background:#fff;color:#17263d;padding:12px 13px;font:13px "DM Sans",Arial,sans-serif;border-radius:2px;outline:none;margin:0}
+.contact-form input:focus,.contact-form textarea:focus{border-color:#4d70e8;box-shadow:0 0 0 3px rgba(77,112,232,.12)}
+.contact-form textarea{resize:vertical;min-height:115px;line-height:1.5}
+.contact-form .contact-submit{display:flex;width:100%;margin-top:10px}
+.contact-form .form-status{font-size:11px;line-height:1.6;color:#68758a;margin:4px 0 0;min-height:18px}
+.contact-form .form-status.success{color:#16794b}
+.contact-form .form-status.error{color:#b42318}
+.contact-form .hp-field,[hidden].hp-field{display:none!important}
+.contact-submit:disabled{opacity:.65;cursor:wait}
+@media(max-width:680px){.contact-section{padding:28px 20px}.contact-card{padding:20px}.contact-form{margin-top:16px}.contact-form input:not([type="hidden"]),.contact-form textarea{font-size:16px}}
