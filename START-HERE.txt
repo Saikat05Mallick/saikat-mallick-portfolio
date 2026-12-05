@@ -1,0 +1,48 @@
+SAIKAT MALLICK — PORTFOLIO WEBSITE
+==================================
+
+OPEN THE WEBSITE
+1. Extract this ZIP file.
+2. Open the extracted folder.
+3. Double-click index.html.
+4. It should open in your browser.
+
+IMPORTANT
+- You do NOT need npm, Node.js, a terminal, or a package manager.
+- Keep index.html, styles.css and script.js together in the same folder.
+- To preview changes after editing, save the file and refresh your browser.
+- Do not rename the three website files.
+
+EDITING YOUR WEBSITE
+- Text and sections: open index.html in VS Code.
+- Colours, spacing and layout: open styles.css.
+- Menu, dark mode and copy-email interaction: open script.js.
+- Make a duplicate copy of the folder before making edits.
+
+YOUR LINKS INCLUDED
+LinkedIn: https://www.linkedin.com/in/saikat-mallick-2b8b50300/
+GitHub: https://github.com/Saikat05Mallick
+Gmail: saikatmallick790@gmail.com
+Medium blog: https://lnkd.in/dy4mSqjU
+
+CONTACT FORM
+The website currently provides a Gmail compose link and copy-email button.
+It does not collect website form submissions. To add a real form later:
+1. Create a free Formspree account.
+2. Create a form and verify your email address.
+3. Copy the endpoint Formspree gives you.
+4. Ask for help adding that endpoint to the website.
+Never publish a Formspree endpoint until you have verified it.
+
+ACCURACY NOTES
+- SmartED Innovation role dates were not supplied and are not invented.
+- Business Management Club appears once pending confirmation of the duplicate CV entry.
+- The VEDA FORM email campaign is described as a draft-mode academic demonstration, not a live send.
+- Project-specific GitHub and LinkedIn post URLs were not supplied. The project cards link to your profiles, not invented repository/post URLs.
+- Dashboard preview artwork is illustrative, not a live data feed or real screenshot.
+- Upcoming projects are clearly labelled as in development.
+- Skills are described conservatively as basics/fundamentals where appropriate.
+
+PUBLISHING
+You can publish this static website for free using GitHub Pages with a public repository.
+The website is not online merely because it opens on your Mac. Ask for help with GitHub Pages when ready.
