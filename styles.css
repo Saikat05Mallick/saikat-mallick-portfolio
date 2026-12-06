@@ -29,3 +29,17 @@
 .contact-form .hp-field,[hidden].hp-field{display:none!important}
 .contact-submit:disabled{opacity:.65;cursor:wait}
 @media(max-width:680px){.contact-section{padding:28px 20px}.contact-card{padding:20px}.contact-form{margin-top:16px}.contact-form input:not([type="hidden"]),.contact-form textarea{font-size:16px}}
+
+/* Dark mode: improve Explore Selected Work button contrast */
+[data-theme="dark"] .button-primary {
+    background: #edf2fb;
+    color: #17263d;
+    border-color: #edf2fb;
+}
+
+[data-theme="dark"] .button-primary:hover {
+    background: #4d70e8;
+    color: #ffffff;
+    border-color: #4d70e8;
+}
+
